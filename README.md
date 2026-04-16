@@ -7,10 +7,8 @@ Soy Developer especializado en **AP** (Addon as Plugin) plugins que usan Resourc
 | Categoría   | Herramientas |
 |------------|-------------|
 | Frameworks | PocketMine-MP, Laravel|
-| APIs       | FormAPI, EconomyAPI, PurePerms, PureChat |
+| APIs       | FormAPI, EconomyAPI, Customies, InvMenu, CommanDo, etc, etc. |
 | Base de datos | MySQL (PDO) |
-| Enfoque    | Plugins, sistemas PvP, economía, inventarios |
-
 ## 🐍 Python
 
 | Categoría   | Herramientas |
@@ -18,7 +16,7 @@ Soy Developer especializado en **AP** (Addon as Plugin) plugins que usan Resourc
 | Frameworks | Flask, Gunicorn, Ursina, CTK |
 | Frontend   | Tailwind CSS |
 | Base de datos | MySQL |
-| Enfoque    | Web shop, sistema modular (auth, admin, shop) |
+| Enfoque    | Web shop, sistema modular (auth, admin, shop), games |
 
 ## ☕ Java
 
